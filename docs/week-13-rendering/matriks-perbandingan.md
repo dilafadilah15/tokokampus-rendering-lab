@@ -1,8 +1,10 @@
 # Matriks Perbandingan Strategi Rendering Modern
 
 **Tanggal:** 2026-12-09
-**Penyusun:** Nurfadilah, [isi NIM]
-**Proyek / Repositori:** tokokampus-rendering-lab (Next.js 14, App Router), [isi link repo]
+
+**Penyusun:** Nurfadilah, 60900124008
+
+**Proyek / Repositori:** tokokampus-rendering-lab (Next.js 14, App Router), https://github.com/dilafadilah15/tokokampus-rendering-lab
 
 ## 1. Tabel Perbandingan Strategi Rendering
 

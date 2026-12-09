@@ -1,7 +1,9 @@
 # Laporan Baseline Profiling — Pekan 13
 
 **Penyusun:** Nurfadilah, 60900124008
+
 **Proyek:** tokokampus-rendering-lab (Next.js 14, App Router)
+
 **Kondisi pengukuran:** mode produksi (`npm run build` lalu `npm start`), Chrome Incognito, Lighthouse Mobile (kategori Performance dan SEO).
 
 ## 1. Hasil Pengukuran
